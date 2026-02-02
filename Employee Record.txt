@@ -1,0 +1,14 @@
+Employee ID: 1
+CNIC number: 34101-2827283-3
+Employee name: Eesha
+Age: 28
+Address: Gujranwala
+Occupation: PharmacistWork experience: 2
+Qualification: years
+
+Employee ID: 2
+CNIC number: 34101-6489637-9
+Employee name: Ali
+Age: 25
+Address: Rahwali
+

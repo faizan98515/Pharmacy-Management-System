@@ -1,0 +1,14 @@
+sale ID: 0
+Date: Sat Jun 01 22:35:38 PKT 2024
+Sold to: 
+Name: Shoaib   Age: 23   Contact info: 03024201242
+
+Medicines Sold: 
+Name: Aspirin   Potency: 100mg   Quantity: 20.0   Sale price per unit: 2.0   Amount: 40.0
+
+Total Sale Amount: 40.0
+Discount: 0.0%
+Total Sale Amount with discount: 40.0
+
+Net Sales: 
+40.000000

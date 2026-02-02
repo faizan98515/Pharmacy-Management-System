@@ -1,0 +1,29 @@
+Purchase ID: 0
+Purchase Date: Sat Jun 01 22:43:01 PKT 2024
+Purchased From: Supplier ID: 0
+Name: Saadullah
+Contact Info: 03002212312
+Address: quetta
+Received Medicines:
+Medicine ID: 0
+Medicine name: Prednisone
+Manufacturer: Swift
+Expiry Date: 2024-6-15
+Quantity: 20.0
+Cost Price: 2.8
+Sale Price: 5.5
+Demand: High
+
+Medicine ID: 1
+Medicine name: Diazepam
+Manufacturer: Mega
+Expiry Date: 2024-6-20
+Quantity: 30.0
+Cost Price: 2.0
+Sale Price: 4.5
+Demand: Medium
+
+
+Total Purchase Amount: 116.0
+
+Net Purchase amount:    116.000000

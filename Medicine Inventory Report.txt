@@ -1,0 +1,120 @@
+Medicine ID: 0
+Medicine name: Paracetamol
+Manufacturer: ABC Pharmaceuticals
+Expiry Date: 2023-12-31
+Quantity: 100.0
+Cost Price: 2.5
+Sale Price: 5.0
+Demand: High
+
+
+Medicine ID: 1
+Medicine name: Ibuprofen
+Manufacturer: XYZ Pharma
+Expiry Date: 2023-11-30
+Quantity: 50.0
+Cost Price: 3.0
+Sale Price: 6.5
+Demand: Medium
+
+
+Medicine ID: 2
+Medicine name: Ciprofloxacin
+Manufacturer: MediLife
+Expiry Date: 2023-12-15
+Quantity: 80.0
+Cost Price: 4.0
+Sale Price: 8.0
+Demand: Low
+
+
+Medicine ID: 3
+Medicine name: Aspirin
+Manufacturer: Generic Meds
+Expiry Date: 2023-11-30
+Quantity: 100.0
+Cost Price: 1.0
+Sale Price: 2.0
+Demand: High
+
+
+Medicine ID: 4
+Medicine name: Omeprazole
+Manufacturer: Healthy Pharmaceuticals
+Expiry Date: 2023-12-31
+Quantity: 60.0
+Cost Price: 5.5
+Sale Price: 10.0
+Demand: Medium
+
+
+Medicine ID: 5
+Medicine name: Amoxicillin
+Manufacturer: Wellness Drugs
+Expiry Date: 2023-12-15
+Quantity: 90.0
+Cost Price: 3.5
+Sale Price: 7.0
+Demand: Low
+
+
+Medicine ID: 6
+Medicine name: Diazepam
+Manufacturer: Mega Cure
+Expiry Date: 20235-11-30
+Quantity: 50.0
+Cost Price: 2.0
+Sale Price: 4.5
+Demand: Medium
+
+
+Medicine ID: 7
+Medicine name: Lisinopril
+Manufacturer: Pharma Haven
+Expiry Date: 2023-12-31
+Quantity: 70.0
+Cost Price: 4.5
+Sale Price: 9.0
+Demand: High
+
+
+Medicine ID: 8
+Medicine name: Simvastatin
+Manufacturer: Cure Express
+Expiry Date: 2023-12-15
+Quantity: 110.0
+Cost Price: 6.0
+Sale Price: 12.0
+Demand: Low
+
+
+Medicine ID: 9
+Medicine name: Prednisone
+Manufacturer: Swift Pharma
+Expiry Date: 2023-11-30
+Quantity: 30.0
+Cost Price: 2.8
+Sale Price: 5.5
+Demand: High
+
+
+Medicine ID: 0
+Medicine name: Prednisone
+Manufacturer: Swift
+Expiry Date: 2024-6-15
+Quantity: 20.0
+Cost Price: 2.8
+Sale Price: 5.5
+Demand: High
+
+
+Medicine ID: 1
+Medicine name: Diazepam
+Manufacturer: Mega
+Expiry Date: 2024-6-20
+Quantity: 30.0
+Cost Price: 2.0
+Sale Price: 4.5
+Demand: Medium
+
+
